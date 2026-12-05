@@ -1,0 +1,4 @@
+{
+  "site": "wiki",
+  "build": "node build.mjs"
+}
