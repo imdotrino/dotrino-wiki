@@ -357,6 +357,13 @@
           }
         },
         {
+          "slug": "cancionero",
+          "title": {
+            "es": "Cancionero con acordes",
+            "en": "Songbook with chords"
+          }
+        },
+        {
           "slug": "facturacion",
           "title": {
             "es": "Facturación electrónica (SRI)",
