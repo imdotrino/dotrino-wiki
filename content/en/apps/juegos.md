@@ -1,6 +1,6 @@
 ---
 title: The games
-description: Chess, Cuarenta, Sudoku, Offroad, Critters, Diamonds, Trivia and GridGame — what each one is and how it plays.
+description: Chess, Cuarenta, Cards, Sudoku, Offroad, Critters, Diamonds, Trivia and GridGame — what each one is and how it plays.
 ---
 
 # The games
@@ -26,6 +26,26 @@ Chess online. Create a **public** game (anyone sees it in the lobby and joins) o
 
 Ecuador's traditional card game, for **2 or 4 players**, with the rules everybody
 grew up with.
+
+### Cards
+
+[`cards.dotrino.com`](https://cards.dotrino.com/) · repo
+[`dotrino-cards`](https://github.com/imdotrino/dotrino-cards)
+
+Card games whose **rules you write**: which cards there are, where they go, how a turn
+works and what each card does. It comes with three to start: **Monsters** (spend your
+energy on creatures and attack the rival hero), **Crazy Eights** and **Cuarenta**.
+
+- **Play**: pick the game and how many players. It's played on one device, passed from
+  hand to hand; if the game has cards in hand, the screen is covered between turns and
+  each player taps "Show my hand" on their turn. Tap a card to play it, or pick the
+  action below and then the cards.
+- **Change the rules**: "Copy and edit" opens the rules in an editor that tells you right
+  away if something can't be played. "Try it" plays it without saving.
+- **Ask an AI**: "Copy instructions for an AI" copies the format explanation with an
+  example. Paste it into the AI you use, describe the game you want and paste its answer
+  into the editor. Cards doesn't talk to any AI.
+- **Your games** are kept in your storage, with your profile, and reach your other devices.
 
 ### GridGame
 

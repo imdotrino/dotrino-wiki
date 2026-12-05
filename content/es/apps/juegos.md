@@ -1,6 +1,6 @@
 ---
 title: Los juegos
-description: Ajedrez, Cuarenta, Sudoku, Offroad, Critters, Diamonds, Trivia y GridGame: qué es cada uno y cómo se juega.
+description: Ajedrez, Cuarenta, Cards, Sudoku, Offroad, Critters, Diamonds, Trivia y GridGame: qué es cada uno y cómo se juega.
 ---
 
 # Los juegos
@@ -26,6 +26,26 @@ entra) o **privada** (pasas el enlace a quien quieras) y se juega en tiempo real
 
 El juego de naipes tradicional del Ecuador, para **2 ó 4 jugadores**, con sus
 reglas de siempre: caídas, ronda y las 40 piedras.
+
+### Cards
+
+[`cards.dotrino.com`](https://cards.dotrino.com/) · repo
+[`dotrino-cards`](https://github.com/imdotrino/dotrino-cards)
+
+Juegos de cartas cuyas **reglas escribes tú**: qué cartas hay, dónde se ponen, cómo va
+el turno y qué hace cada carta. Trae tres para empezar: **Monstruos** (sacas criaturas
+con tu energía y atacas al héroe rival), **Ocho locos** y **Cuarenta**.
+
+- **Jugar**: eliges el juego y cuántos juegan. Se juega en un solo aparato, pasándolo de
+  mano en mano; si el juego tiene cartas en la mano, la pantalla se tapa entre turnos y
+  cada quien pulsa «Ver mi mano» cuando le toca. Tocas una carta para jugarla, o eliges
+  la acción abajo y luego las cartas.
+- **Cambiar las reglas**: «Copiar y editar» abre las reglas en un editor que te avisa
+  al momento si algo no se puede jugar. «Probar» lo juega sin guardarlo.
+- **Pedírselo a una IA**: «Copiar instrucciones para una IA» copia la explicación del
+  formato con un ejemplo. La pegas en la IA que uses, describes el juego que quieres y
+  pegas su respuesta en el editor. Cards no habla con ninguna IA.
+- **Tus juegos** se guardan en tu almacén, con tu perfil, y llegan a tus otros aparatos.
 
 ### GridGame
 
