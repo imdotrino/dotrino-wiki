@@ -17,6 +17,9 @@ No pide permisos de administrador: se instala solo para ti, en
 ventana, y **Dotrino Vault** queda en el menú Inicio: es [la ventana de la
 bóveda](/vault/ventana/), donde se manejan tus aparatos, tus llaves y tus variables.
 
+La primera vez que la abres no hay ninguna cuenta: eliges **crear una cuenta nueva** o
+**unirte a la tuya**, si ya la tienes en otra bóveda.
+
 ## Arranque al iniciar sesión
 
 Se cambia en la ventana, en **Ajustes**, o desde una terminal:

@@ -17,6 +17,9 @@ It does not ask for administrator rights: it installs for you alone, in
 with no window, and **Dotrino Vault** is in the Start menu: it is [the vault
 window](/en/vault/ventana/), where your devices, keys and variables are managed.
 
+The first time you open it there is no account: you choose **create a new account** or
+**join yours**, if you already have it in another vault.
+
 ## Start at sign-in
 
 Change it in the window, under **Settings**, or from a terminal:

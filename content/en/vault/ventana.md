@@ -13,6 +13,14 @@ It comes with the [Linux](/en/vault/instalar-linux/), [Windows](/en/vault/instal
 and [macOS](/en/vault/instalar-macos/) installers. On Linux it is in the applications menu,
 or `dotrino-vault-desktop`.
 
+## The first time
+
+A freshly installed vault has no account. The window lets you choose:
+
+- **Create a new account.** You give it a name and it is kept on this computer.
+- **Join my account.** If your account is already in another vault, press `p` there and
+  paste here the invitation it shows.
+
 ## How to use it
 
 - **Vaults.** The list of your profiles. Click one, then **Open** (or double-click).

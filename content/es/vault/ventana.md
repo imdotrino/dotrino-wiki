@@ -14,6 +14,14 @@ La traen los instaladores de [Linux](/vault/instalar-linux/),
 [Windows](/vault/instalar-windows/) y [macOS](/vault/instalar-macos/). En Linux está en el
 menú de aplicaciones o con `dotrino-vault-desktop`.
 
+## La primera vez
+
+Una bóveda recién instalada no tiene ninguna cuenta. La ventana te da a elegir:
+
+- **Crear una cuenta nueva.** Le pones un nombre y queda guardada en esta computadora.
+- **Unirme a mi cuenta.** Si tu cuenta ya está en otra bóveda, pulsa `p` allí y pega
+  aquí la invitación que te enseña.
+
 ## Cómo se usa
 
 - **Bóvedas.** La lista de tus perfiles. Pulsa uno y luego **Entrar** (o pulsa dos veces).
