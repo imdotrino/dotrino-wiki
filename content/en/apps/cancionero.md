@@ -5,7 +5,7 @@ description: Chords above the lyrics, change the key, diagrams for guitar, ukule
 
 # Songbook — your songs with chords
 
-[`songbook.dotrino.com`](https://songbook.dotrino.com/)
+[`songbook.dotrino.com`](https://songbook.dotrino.com/) · repo `dotrino-songbook`
 
 Songbook keeps your songs with the chords above the lyrics. What you save stays in
 [your storage](/en/empezar/privacidad/), inside your profile.

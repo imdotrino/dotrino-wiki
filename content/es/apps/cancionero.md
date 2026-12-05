@@ -5,7 +5,7 @@ description: Acordes sobre la letra, cambiar de tono, diagramas para guitarra, u
 
 # Cancionero — tus canciones con acordes
 
-[`songbook.dotrino.com`](https://songbook.dotrino.com/)
+[`songbook.dotrino.com`](https://songbook.dotrino.com/) · repo `dotrino-songbook`
 
 El Cancionero (Songbook en inglés) guarda tus canciones con los acordes encima de la letra. Lo
 que guardas queda en [tu almacén](/empezar/privacidad/), dentro de tu perfil.
