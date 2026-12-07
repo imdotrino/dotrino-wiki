@@ -135,6 +135,27 @@ offline and needs no account.
 **To delete everything:** delete your notes in the app (the deletion also reaches your vault and
 your other devices) and uninstall it.
 
+### Songbook (Android and iPhone)
+
+**Songbook** (`com.dotrino.songbook`) keeps your songs **encrypted on the phone itself**. It
+works offline and needs no account.
+
+- **Web search.** When you search for or open a song from Cifra Club, Ultimate Guitar or
+  LaCuerda, **your phone** downloads the page straight from that site, without going through
+  Dotrino. That site sees the visit like any other (your internet address), without your cookies.
+- **If you link the phone to your vault**, your songs are copied to it **sealed**, along the
+  usual path (direct when possible, otherwise through our relay server, which can't read them).
+  If you don't link it, they never leave the phone.
+- **Camera.** Only if you open it, to read the code that pairs it with your vault. The image is
+  processed on the phone and is neither stored nor sent.
+- **Your keys and your profile** live in Dotrino Identity (Android) or in the space the Dotrino
+  apps share (iPhone), as with the other apps.
+- **No notifications, no statistics and no crash reports.** Songbook uses neither Firebase nor
+  any other third-party service.
+
+**To delete everything:** delete your songs in the app (the deletion also reaches your vault and
+your other devices) and uninstall it.
+
 ### The iPhone and iPad apps
 
 This covers **Dotrino** (`com.dotrino.app`) on the App Store. On iPhone and iPad there is no

@@ -137,6 +137,27 @@ conexión y no necesita cuenta.
 **Para borrarlo todo:** borra las notas desde la app (el borrado llega también a tu bóveda y a
 tus otros aparatos) y desinstálala.
 
+### Cancionero (Android y iPhone)
+
+**Cancionero** (`com.dotrino.songbook`) guarda tus canciones **cifradas en el propio teléfono**.
+Funciona sin conexión y no necesita cuenta.
+
+- **Buscar en la web.** Cuando buscas o abres una canción de Cifra Club, Ultimate Guitar o
+  LaCuerda, **tu teléfono** descarga la página directamente de ese sitio, sin pasar por Dotrino.
+  Ese sitio ve la visita como cualquier otra (tu dirección de internet), sin cookies tuyas.
+- **Si enlazas el teléfono a tu bóveda**, tus canciones se copian a ella **cerradas**, por el
+  camino de siempre (directo cuando se puede, y si no, por nuestro servidor de reenvío, que no
+  puede leerlas). Si no lo enlazas, no salen del teléfono.
+- **Cámara.** Solo si tú la abres, para leer el código de emparejar con la bóveda. La imagen se
+  procesa en el teléfono y no se guarda ni se envía.
+- **Tus llaves y tu perfil** viven en Identidad Dotrino (Android) o en el espacio que comparten
+  las apps de Dotrino (iPhone), como en las demás apps.
+- **Sin avisos, sin estadísticas y sin informes de errores.** Cancionero no usa Firebase ni
+  ningún otro servicio de terceros.
+
+**Para borrarlo todo:** borra las canciones desde la app (el borrado llega también a tu bóveda y
+a tus otros aparatos) y desinstálala.
+
 ### Las apps de iPhone y iPad
 
 Esto vale para **Dotrino** (`com.dotrino.app`) en la App Store. En iPhone y iPad no hay app de
