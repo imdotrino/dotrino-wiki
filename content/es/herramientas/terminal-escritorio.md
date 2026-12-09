@@ -309,7 +309,8 @@ te dice cuántas y te pregunta antes. En una terminal es `dotrino-terminal resta
 ## Enrolar un perfil
 
 Enrolar es enlazar un perfil con tu bóveda, para que tus otros aparatos puedan abrir sus
-consolas. Se hace una vez por perfil.
+consolas. Se hace una vez por perfil. Si no tienes la bóveda en otra computadora, mira
+[un perfil con su propia bóveda](#un-perfil-con-su-propia-boveda-sin-otra-computadora).
 
 1. En la app: **Perfil → Enrolar…**. La ventana pasa a pedirte los datos.
 2. Escribe un **nombre** para el perfil (letras minúsculas, números y guiones: `casa`,
@@ -323,6 +324,49 @@ consolas. Se hace una vez por perfil.
 Si cancelas o algo falla, la ventana vuelve al perfil que tenía. Si enrolas un perfil que ya
 estaba en uso solo en esta computadora, sus consolas abiertas siguen vivas y pasan a verse
 desde tus aparatos.
+
+## Un perfil con su propia bóveda (sin otra computadora)
+
+Desde la versión 0.67.0 un perfil puede ser **su propia bóveda**. No hace falta tener la bóveda
+en otra computadora: el perfil guarda su llave aquí, cerrada con una contraseña, y desde aquí
+dejas entrar a tu teléfono.
+
+**1. Crear el perfil** (una vez):
+
+```
+dotrino-terminal link --own --name casa
+```
+
+Te pide una **contraseña de 12 caracteres o más**, dos veces. Guárdala: sin ella no puedes
+añadir aparatos. El nombre que eliges (`casa`) es el que verán tus aparatos al entrar.
+
+Un perfil que ya está enlazado con otra bóveda no se puede convertir: usa un nombre nuevo. Tus
+otros perfiles no cambian.
+
+**2. Dejar entrar al teléfono:**
+
+```
+dotrino-terminal pair --name casa
+```
+
+1. Te pide la contraseña del perfil.
+2. Enseña un **código QR**. Escanéalo con la app Dotrino. Si el teléfono está cerca, también lo
+   encuentra con **Descubrir**, por la red local o por Bluetooth.
+3. El teléfono enseña un **código de 6 cifras**. Escríbelo en la terminal.
+4. Listo: el teléfono ya ve esta computadora y abre sus consolas.
+
+La invitación dura 5 minutos. Ctrl+C la cancela. La contraseña solo abre la llave mientras dura
+la invitación: al terminar, la vuelve a cerrar.
+
+**3. Que el perfil arranque solo al encender la computadora:**
+
+```
+dotrino-terminal service install --name casa
+```
+
+Sin esto, el perfil corre mientras la computadora está encendida y se apaga al reiniciarla.
+`dotrino-terminal service status --name casa` dice si está instalado y `uninstall` lo quita.
+Cada perfil tiene su propio servicio: para levantar otro, repite la orden con su nombre.
 
 ## Cuando alguien entra desde otro aparato
 
@@ -346,6 +390,8 @@ dotrino-terminal attach <id> --machine oficina   # volver a una de allí (ls y k
 dotrino-terminal run --machine oficina -- 'git status'   # corre una orden allí sin abrir consola: su salida y su código
 dotrino-terminal profiles             # los perfiles de esta computadora
 dotrino-terminal link                 # enrolar un perfil
+dotrino-terminal link --own --name casa   # un perfil con su propia bóveda (contraseña)
+dotrino-terminal pair --name casa     # dejar entrar a otro aparato en ese perfil (QR + código)
 dotrino-terminal rename <perfil> <nuevo>   # cambiarle el nombre
 dotrino-terminal vscode               # la terminal de VS Code abre consolas de aquí (--off lo deshace)
 dotrino-terminal desktop update       # actualiza la app de escritorio (--check solo mira)
@@ -353,6 +399,7 @@ dotrino-terminal agents               # con qué versión corre el programa de l
 dotrino-terminal restart              # lo reinicia para usar la versión instalada (cierra sus consolas)
 dotrino-terminal network              # por dónde va cada conexión con tus otros aparatos y cuánto pasó
 dotrino-terminal service install      # el agente arranca solo al encender (uninstall lo quita; status lo dice)
+dotrino-terminal service install --name casa   # lo mismo para un perfil concreto
 ```
 
 Si el programa de las consolas no está corriendo, `dotrino-terminal` lo arranca solo.

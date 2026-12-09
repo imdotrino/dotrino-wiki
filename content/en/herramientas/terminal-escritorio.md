@@ -308,7 +308,8 @@ many and asks first. In a terminal it is `dotrino-terminal restart`.
 ## Enroll a profile
 
 Enrolling links a profile to your vault, so your other devices can open its consoles. You do
-it once per profile.
+it once per profile. If you don't have the vault on another computer, see
+[a profile with its own vault](#a-profile-with-its-own-vault-no-other-computer).
 
 1. In the app: **Profile → Enroll…**. The window asks you for the details.
 2. Type a **name** for the profile (lowercase letters, numbers and dashes: `home`, `work`).
@@ -321,6 +322,50 @@ it once per profile.
 If you cancel or something fails, the window goes back to the profile it had. If you enroll a
 profile that was in use on this computer only, its open consoles stay alive and become
 reachable from your devices.
+
+## A profile with its own vault (no other computer)
+
+Since version 0.67.0 a profile can be **its own vault**. You don't need a vault on another
+computer: the profile keeps its key here, locked with a password, and you let your phone in from
+here.
+
+**1. Create the profile** (once):
+
+```
+dotrino-terminal link --own --name home
+```
+
+It asks for a **password of 12 characters or more**, twice. Keep it: without it you can't add
+devices. The name you pick (`home`) is the one your devices will see when they join.
+
+A profile already linked to another vault can't be converted: use a new name. Your other
+profiles don't change.
+
+**2. Let your phone in:**
+
+```
+dotrino-terminal pair --name home
+```
+
+1. It asks for the profile's password.
+2. It shows a **QR code**. Scan it with the Dotrino app. If the phone is nearby, it also finds
+   it with **Discover**, over the local network or Bluetooth.
+3. The phone shows a **6-digit code**. Type it in the terminal.
+4. Done: the phone now sees this computer and opens its consoles.
+
+The invitation lasts 5 minutes. Ctrl+C cancels it. The password only opens the key while the
+invitation lasts: when it ends, the key is locked again.
+
+**3. Have the profile start by itself when the computer boots:**
+
+```
+dotrino-terminal service install --name home
+```
+
+Without this, the profile runs while the computer is on and stops when it restarts.
+`dotrino-terminal service status --name home` says whether it is installed and `uninstall`
+removes it. Each profile has its own service: to start another one, repeat the command with its
+name.
 
 ## When someone comes in from another device
 
@@ -344,6 +389,8 @@ dotrino-terminal attach <id> --machine office   # go back to one over there (ls 
 dotrino-terminal run --machine office -- 'git status'   # run a command there without a console: its output and exit code
 dotrino-terminal profiles             # this computer's profiles
 dotrino-terminal link                 # enroll a profile
+dotrino-terminal link --own --name home   # a profile with its own vault (password)
+dotrino-terminal pair --name home     # let another device into that profile (QR + code)
 dotrino-terminal rename <profile> <new>    # rename it
 dotrino-terminal vscode               # VS Code's terminal opens consoles from here (--off undoes it)
 dotrino-terminal desktop update       # update the desktop app (--check only looks)
@@ -351,6 +398,7 @@ dotrino-terminal agents               # which version of the console program eac
 dotrino-terminal restart              # restart it to use the installed version (closes its consoles)
 dotrino-terminal network              # which path each connection with your other devices takes, and how much went through
 dotrino-terminal service install      # the agent starts by itself at boot (uninstall removes it; status tells)
+dotrino-terminal service install --name home   # the same for a given profile
 ```
 
 If the console program is not running, `dotrino-terminal` starts it by itself.
