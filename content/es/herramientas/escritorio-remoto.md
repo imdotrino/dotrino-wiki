@@ -35,6 +35,12 @@ Entra **solo** un aparato que tú hayas enlazado, y todo viaja cifrado de punta 
 
 En la computadora que quieres usar, con [Node](https://nodejs.org/) instalado:
 
+Los paquetes `@dotrino/*` no están en npmjs: salen del registro de Dotrino. Díselo a npm una vez por máquina:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```
 npm install -g @dotrino/remote-desktop-agent
 dotrino-remote-desktop-agent

@@ -15,6 +15,12 @@ un aparato más. Hoy lo usa la Grabadora.
 
 Necesitas Node 22.5 o superior. En tu computadora:
 
+Los paquetes `@dotrino/*` no están en npmjs: salen del registro de Dotrino. Díselo a npm una vez por máquina:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```sh
 npm i -g @dotrino/content
 dotrino-vault pair --service content     # en la máquina de tu bóveda: te da un código

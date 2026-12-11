@@ -28,6 +28,12 @@ comando: [el instalador de Dotrino](/herramientas/instalar/).
 
 **En Windows**, con [Node](https://nodejs.org/) instalado, en PowerShell:
 
+Los paquetes `@dotrino/*` no están en npmjs: salen del registro de Dotrino. Díselo a npm una vez por máquina:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```
 npm install -g @dotrino/terminal-agent
 dotrino-terminal-agent

@@ -32,6 +32,12 @@ on a slow connection. What you touch and type goes back to the computer as if yo
 
 On the computer you want to use, with [Node](https://nodejs.org/) installed:
 
+The `@dotrino/*` packages are not on npmjs: they come from Dotrino's registry. Tell npm once per machine:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```
 npm install -g @dotrino/remote-desktop-agent
 dotrino-remote-desktop-agent

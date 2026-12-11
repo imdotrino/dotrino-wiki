@@ -101,6 +101,12 @@ Hay dos formas de traerlos:
 Para poner el agente (repo
 [`dotrino-expenses-agent`](https://github.com/imdotrino/dotrino-expenses-agent)):
 
+Los paquetes `@dotrino/*` no están en npmjs: salen del registro de Dotrino. Díselo a npm una vez por máquina:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 1. En el PC de tu bóveda, saca una invitación: `dotrino-vault pair --service expenses --scope sign`.
 2. En el PC donde va a correr (puede ser el mismo): `npx @dotrino/expenses-agent`, pega la
    invitación y aprueba el código en tu bóveda.

@@ -25,6 +25,12 @@ Necesita lo mismo que [Terminal](/herramientas/terminal/): la bóveda instalada 
 el agente corriendo en la máquina de destino. El asistente es **Claude Code**, así
 que esa máquina tiene que tenerlo instalado y con tu sesión iniciada.
 
+Los paquetes `@dotrino/*` no están en npmjs: salen del registro de Dotrino. Díselo a npm una vez por máquina:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```
 cd ~/mi-proyecto
 npx @dotrino/ia-agent

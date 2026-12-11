@@ -56,6 +56,12 @@ brokenOf(m)            // passed as is to compat's check()
 
 Before publishing, each package checks what it has installed against the registry:
 
+The `@dotrino/*` packages are not on npmjs: they come from Dotrino's registry. Tell npm once per machine:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```
 npx --yes @dotrino/roadmap@latest check
 ```

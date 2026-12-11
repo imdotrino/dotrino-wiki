@@ -15,6 +15,12 @@ device. Today Recorder uses it.
 
 You need Node 22.5 or later. On your computer:
 
+The `@dotrino/*` packages are not on npmjs: they come from Dotrino's registry. Tell npm once per machine:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```sh
 npm i -g @dotrino/content
 dotrino-vault pair --service content     # on your vault's machine: gives you a code

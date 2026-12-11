@@ -28,6 +28,12 @@ command does: [the Dotrino installer](/en/herramientas/instalar/).
 
 **On Windows**, with [Node](https://nodejs.org/) installed, in PowerShell:
 
+The `@dotrino/*` packages are not on npmjs: they come from Dotrino's registry. Tell npm once per machine:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```
 npm install -g @dotrino/terminal-agent
 dotrino-terminal-agent

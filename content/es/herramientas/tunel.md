@@ -15,6 +15,12 @@ alguien lo que estás haciendo, para que un servicio ajeno te avise de algo
 
 ## Con un comando
 
+Los paquetes `@dotrino/*` no están en npmjs: salen del registro de Dotrino. Díselo a npm una vez por máquina:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```
 npx @dotrino/tunnel 3000
 ```

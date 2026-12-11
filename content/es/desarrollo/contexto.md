@@ -5,7 +5,7 @@ description: Busca por significado en los documentos, la memoria y los commits d
 
 # Contexto de una carpeta para Claude Code
 
-[`@dotrino/context`](https://www.npmjs.com/package/@dotrino/context) · repo
+`@dotrino/context` · repo
 [`dotrino-context`](https://github.com/imdotrino/dotrino-context)
 
 Cuando trabajas con Claude Code en un proyecto grande, lo que necesita saber está
@@ -55,6 +55,12 @@ Para excluir rutas, un `.dotrino-contextignore` en la raíz de la carpeta, con l
 sintaxis corta de `.gitignore`.
 
 ## Instalar y usar
+
+Los paquetes `@dotrino/*` no están en npmjs: salen del registro de Dotrino. Díselo a npm una vez por máquina:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
 
 ```
 npm i -g @dotrino/context

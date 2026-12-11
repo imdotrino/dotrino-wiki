@@ -56,6 +56,12 @@ brokenOf(m)            // se le pasa tal cual a check() de compat
 
 Antes de publicar, cada paquete cruza lo que tiene instalado contra el registro:
 
+Los paquetes `@dotrino/*` no están en npmjs: salen del registro de Dotrino. Díselo a npm una vez por máquina:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```
 npx --yes @dotrino/roadmap@latest check
 ```

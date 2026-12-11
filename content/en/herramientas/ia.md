@@ -25,6 +25,12 @@ It needs the same as [Terminal](/en/herramientas/terminal/): the vault installed
 and the agent running on the target machine. The assistant is **Claude Code**, so
 that machine needs it installed and signed in.
 
+The `@dotrino/*` packages are not on npmjs: they come from Dotrino's registry. Tell npm once per machine:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```
 cd ~/my-project
 npx @dotrino/ia-agent

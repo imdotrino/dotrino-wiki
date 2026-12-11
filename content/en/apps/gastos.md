@@ -102,6 +102,12 @@ Two ways to bring them in:
 To set up the agent (repo
 [`dotrino-expenses-agent`](https://github.com/imdotrino/dotrino-expenses-agent)):
 
+The `@dotrino/*` packages are not on npmjs: they come from Dotrino's registry. Tell npm once per machine:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 1. On your vault's PC, get an invitation: `dotrino-vault pair --service expenses --scope sign`.
 2. On the PC where it will run (it can be the same): `npx @dotrino/expenses-agent`, paste the
    invitation and approve the code in your vault.

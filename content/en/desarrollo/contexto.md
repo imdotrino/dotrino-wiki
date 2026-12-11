@@ -5,7 +5,7 @@ description: Searches a folder's documents, memory and commits by meaning, on yo
 
 # Folder context for Claude Code
 
-[`@dotrino/context`](https://www.npmjs.com/package/@dotrino/context) · repo
+`@dotrino/context` · repo
 [`dotrino-context`](https://github.com/imdotrino/dotrino-context)
 
 When you work with Claude Code on a large project, what it needs to know is spread out:
@@ -55,6 +55,12 @@ To exclude paths, put a `.dotrino-contextignore` at the folder root, with the sh
 `.gitignore` syntax.
 
 ## Install and use
+
+The `@dotrino/*` packages are not on npmjs: they come from Dotrino's registry. Tell npm once per machine:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
 
 ```
 npm i -g @dotrino/context

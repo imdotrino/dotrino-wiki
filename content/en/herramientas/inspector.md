@@ -19,6 +19,12 @@ no reports, no statistics, no server that ever learns what was found.
 
 ## Getting it running
 
+The `@dotrino/*` packages are not on npmjs: they come from Dotrino's registry. Tell npm once per machine:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```
 npx @dotrino/inspector
 ```

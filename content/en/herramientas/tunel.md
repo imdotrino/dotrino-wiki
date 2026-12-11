@@ -15,6 +15,12 @@ notify you (*webhooks*), or for a bot to find you.
 
 ## With one command
 
+The `@dotrino/*` packages are not on npmjs: they come from Dotrino's registry. Tell npm once per machine:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 ```
 npx @dotrino/tunnel 3000
 ```

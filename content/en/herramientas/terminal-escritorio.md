@@ -32,6 +32,12 @@ It asks for no admin rights and, if you have no Node, it brings it
 ([the Dotrino installer](/en/herramientas/instalar/)). When it finishes, the app's profiles,
 "Enroll…" and consoles panel light up by themselves.
 
+The `@dotrino/*` packages are not on npmjs: they come from Dotrino's registry. Tell npm once per machine:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 On **Windows** that installer does not work: with [Node](https://nodejs.org/) installed, in
 PowerShell, `npm install -g @dotrino/terminal-agent`. The consoles run PowerShell.
 

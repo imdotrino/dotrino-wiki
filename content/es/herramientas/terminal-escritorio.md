@@ -32,6 +32,12 @@ No pide permisos de administrador y, si no tienes Node, lo trae
 ([el instalador de Dotrino](/herramientas/instalar/)). Cuando termina, los perfiles,
 «Enrolar…» y el panel de consolas de la app se activan solos.
 
+Los paquetes `@dotrino/*` no están en npmjs: salen del registro de Dotrino. Díselo a npm una vez por máquina:
+
+```bash
+npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+```
+
 En **Windows** ese instalador no sirve: con [Node](https://nodejs.org/) instalado, en PowerShell,
 `npm install -g @dotrino/terminal-agent`. Las consolas son de PowerShell.
 
