@@ -28,6 +28,10 @@ que guardas queda en [tu almacén](/empezar/privacidad/), dentro de tu perfil.
 - El botón redondo de abajo hace que la canción **avance sola**. Con **−** y **+** cambias la
   velocidad, que se recuerda en esa canción. Mientras avanza, la pantalla no se apaga.
 - **A−** y **A+** cambian el tamaño de la letra.
+- **Pantalla siempre encendida** evita que la pantalla se apague mientras tienes el Cancionero
+  abierto, también con la canción en pausa.
+- **Tablaturas** muestra u oculta las tablaturas de las canciones que las traen. Los acordes y la
+  letra se quedan. Si la canción no trae tablaturas, la opción sale deshabilitada.
 
 ## Traer tus canciones de smartChord
 
