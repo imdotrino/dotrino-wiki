@@ -62,7 +62,7 @@ If you stream on TikTok, you can see your live's chat and gifts inside GridGame,
 the people playing with you can link their TikTok account to their Dotrino profile.
 
 You need a program running on your computer while you stream,
-[`dotrino-tiktok-live`](https://github.com/imdotrino/dotrino-tiktok-live), paired with
+`dotrino-tiktok-live`, paired with
 your account like any other device:
 
 ```sh

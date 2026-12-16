@@ -63,7 +63,7 @@ GridGame, y quien juega contigo puede enlazar su cuenta de TikTok con su perfil 
 Dotrino.
 
 Hace falta un programa en tu computadora mientras transmites,
-[`dotrino-tiktok-live`](https://github.com/imdotrino/dotrino-tiktok-live), emparejado
+`dotrino-tiktok-live`, emparejado
 con tu cuenta como un aparato más:
 
 ```sh
