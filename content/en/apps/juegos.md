@@ -56,6 +56,33 @@ energy on creatures and attack the rival hero), **Crazy Eights** and **Cuarenta*
 surroundings and explores an endless world with programmable props, characters and
 enemies.
 
+#### Your TikTok live in the game
+
+If you stream on TikTok, you can see your live's chat and gifts inside GridGame, and
+the people playing with you can link their TikTok account to their Dotrino profile.
+
+You need a program running on your computer while you stream,
+[`dotrino-tiktok-live`](https://github.com/imdotrino/dotrino-tiktok-live), paired with
+your account like any other device:
+
+```sh
+npm ci
+node bin/cli.js enroll '<invite from your vault>'
+node bin/cli.js serve --user <your TikTok username>
+```
+
+- **You** open GridGame with the same account and see the chat and gifts in a panel.
+  People with a linked TikTok are marked.
+- **People playing with you** see "Link my TikTok". They get a code, type it in your
+  live's chat and they are linked. "Remove the link" undoes it whenever they want.
+- **Which TikTok account is which profile** is kept only by that program, encrypted on
+  your computer. The person's profile shows "verified on TikTok", without their TikTok
+  username.
+- TikTok has no official way to read a live. The program uses a library that reads
+  what the TikTok website reads, and the connection is signed by an outside service
+  (Euler Stream), which sees which live you connect to. If TikTok changes something,
+  it can stop working.
+
 ## Single player
 
 ### Sudoku

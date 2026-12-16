@@ -56,6 +56,34 @@ con tu energía y atacas al héroe rival), **Ocho locos** y **Cuarenta**.
 entorno y se explora un mundo infinito con objetos, personajes y enemigos
 programables.
 
+#### Tu directo de TikTok en la partida
+
+Si transmites en TikTok, puedes ver el chat y los regalos de tu directo dentro de
+GridGame, y quien juega contigo puede enlazar su cuenta de TikTok con su perfil de
+Dotrino.
+
+Hace falta un programa en tu computadora mientras transmites,
+[`dotrino-tiktok-live`](https://github.com/imdotrino/dotrino-tiktok-live), emparejado
+con tu cuenta como un aparato más:
+
+```sh
+npm ci
+node bin/cli.js enroll '<invitación de tu bóveda>'
+node bin/cli.js serve --user <tu usuario de TikTok>
+```
+
+- **Tú** abres GridGame con la misma cuenta y ves el chat y los regalos en un panel.
+  Quien tiene su TikTok enlazado sale marcado.
+- **Quien juega contigo** ve «Enlazar mi TikTok». Le sale un código, lo escribe en el
+  chat de tu directo y queda enlazado. Con «Quitar el enlace» lo deshace cuando quiera.
+- **Qué cuenta de TikTok es qué perfil** lo guarda solo ese programa, cifrado en tu
+  computadora. En el perfil de la persona queda «verificado en TikTok», sin su usuario
+  de TikTok.
+- TikTok no tiene una forma oficial de leer un directo. El programa usa una librería
+  que lee lo mismo que la web de TikTok, y la conexión la firma un servicio externo
+  (Euler Stream), que ve a qué directo te conectas. Si TikTok cambia algo, puede
+  dejar de funcionar.
+
 ## De un jugador
 
 ### Sudoku
