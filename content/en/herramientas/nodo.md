@@ -26,5 +26,6 @@ node bin/cli.js serve    # keeps it running
 
 ## Status
 
-It is just starting. The node already runs and passes messages, but apps don't yet know on their
-own which nodes to use: that comes later, together with the window to set it up.
+It is just starting. The node already runs and passes messages, and apps find it on their own. If
+a node stops delivering, apps stop using it and send through the server. A window to set it up
+comes later.

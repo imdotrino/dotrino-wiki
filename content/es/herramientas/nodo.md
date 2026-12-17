@@ -27,5 +27,6 @@ node bin/cli.js serve    # lo deja corriendo
 
 ## Estado
 
-Está empezando. El nodo ya corre y pasa mensajes, pero las apps todavía no saben solas qué nodos
-usar: eso llega más adelante, junto con la ventana para configurarlo.
+Está empezando. El nodo ya corre y pasa mensajes, y las apps lo encuentran solas. Si un nodo deja
+de entregar, las apps dejan de usarlo y mandan por el servidor. Más adelante llega una ventana para
+configurarlo.
