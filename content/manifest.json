@@ -485,6 +485,13 @@
           }
         },
         {
+          "slug": "nodo",
+          "title": {
+            "es": "El nodo",
+            "en": "The node"
+          }
+        },
+        {
           "slug": "contenido",
           "title": {
             "es": "Content: tus audios en tu computadora",
