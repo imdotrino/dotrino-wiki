@@ -107,12 +107,9 @@ está en [La bóveda en la nube](/vault/nube/) y el diseño en
 
 ## Para conectar Dotrino con lo que ya tienes
 
-**`dotrino-sso`** — repo
-[`dotrino-sso`](https://github.com/imdotrino/dotrino-sso): usar la identidad de
-Dotrino para entrar a aplicaciones ajenas.
 **`dotrino-ad-integration`** — repo
 [`dotrino-ad-integration`](https://github.com/imdotrino/dotrino-ad-integration):
-el camino inverso, que el directorio de la empresa respalde al usuario.
+que el directorio de la empresa respalde al usuario.
 
 Los dos son, por ahora, **documentos de diseño**: ver
 [Documentos de diseño](/desarrollo/diseno/).

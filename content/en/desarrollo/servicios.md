@@ -105,12 +105,9 @@ created, refunds the first month. It is bought at
 
 ## Connecting Dotrino to what you already run
 
-**`dotrino-sso`** — repo
-[`dotrino-sso`](https://github.com/imdotrino/dotrino-sso): using a Dotrino identity
-to sign in to outside applications.
 **`dotrino-ad-integration`** — repo
 [`dotrino-ad-integration`](https://github.com/imdotrino/dotrino-ad-integration):
-the other direction, letting the company directory vouch for the user.
+letting the company directory vouch for the user.
 
 Both are, for now, **design documents**: see
 [Design documents](/en/desarrollo/diseno/).
