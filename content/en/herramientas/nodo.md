@@ -19,10 +19,24 @@ node is a program you run on your computer so those messages go through it inste
 You need Node 22 or newer.
 
 ```sh
-npm ci
-node bin/cli.js info     # the node's key
-node bin/cli.js serve    # keeps it running
+npm i -g --@dotrino:registry=https://dotrino-deps.s3.amazonaws.com/npm/ @dotrino/node
+dotrino-node serve    # keeps it running
+dotrino-node claim    # with the node running: the link to say "this node is mine"
 ```
+
+Open that link with your account and press the button that says the node is yours. Apps only use a
+node that has an account.
+
+## It updates itself
+
+On Linux, the node looks once a day for a new version, checks that Dotrino signed it, tries it on the
+side and installs it. It restarts to run it when nothing is passing through; for that, something has
+to start it again, such as a service of your user.
+
+- `dotrino-node info` tells you which version is running and whether there is a new one.
+- `dotrino-node update --approval on` makes it wait for your permission, which you give with
+  `dotrino-node update --now`.
+- On Windows it does not install itself yet: it tells you, and you repeat the first command above.
 
 ## Status
 
