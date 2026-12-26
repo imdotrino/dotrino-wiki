@@ -79,10 +79,10 @@ node bin/cli.js serve --user <tu usuario de TikTok>
 - **Qué cuenta de TikTok es qué perfil** lo guarda solo ese programa, cifrado en tu
   computadora. En el perfil de la persona queda «verificado en TikTok», sin su usuario
   de TikTok.
-- TikTok no tiene una forma oficial de leer un directo. El programa usa una librería
-  que lee lo mismo que la web de TikTok, y la conexión la firma un servicio externo
-  (Euler Stream), que ve a qué directo te conectas. Si TikTok cambia algo, puede
-  dejar de funcionar.
+- TikTok no tiene una forma oficial de leer un directo. El programa se conecta directo
+  a TikTok, sin terceros, como un espectador anónimo: no usa tu cuenta de TikTok, y
+  TikTok ve la conexión desde tu internet. Si TikTok cambia algo, puede dejar de
+  funcionar.
 
 ## De un jugador
 

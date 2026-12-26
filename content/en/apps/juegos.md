@@ -78,10 +78,10 @@ node bin/cli.js serve --user <your TikTok username>
 - **Which TikTok account is which profile** is kept only by that program, encrypted on
   your computer. The person's profile shows "verified on TikTok", without their TikTok
   username.
-- TikTok has no official way to read a live. The program uses a library that reads
-  what the TikTok website reads, and the connection is signed by an outside service
-  (Euler Stream), which sees which live you connect to. If TikTok changes something,
-  it can stop working.
+- TikTok has no official way to read a live. The program connects straight to TikTok,
+  with no third parties, as an anonymous viewer: it does not use your TikTok account,
+  and TikTok sees the connection from your internet. If TikTok changes something, it
+  can stop working.
 
 ## Single player
 
